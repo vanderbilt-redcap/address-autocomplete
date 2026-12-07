@@ -28,16 +28,16 @@ class AddressExternalModule extends \ExternalModules\AbstractExternalModule
 			$defaultLng = "-86.801";
 		}
 		if ($key) {
-			$autocompletes = $this->getProjectSetting('autocomplete', $project_id);
-			$streetNumbers = $this->getProjectSetting('street-number', $project_id);
-			$streets = $this->getProjectSetting('street', $project_id);
-			$cities = $this->getProjectSetting('city', $project_id);
-			$counties = $this->getProjectSetting('county', $project_id);
-			$states = $this->getProjectSetting('state', $project_id);
-			$zips = $this->getProjectSetting('zip', $project_id);
-			$countries = $this->getProjectSetting('country', $project_id);
-			$latitudes = $this->getProjectSetting('latitude', $project_id);
-			$longitudes = $this->getProjectSetting('longitude', $project_id);
+			$autocompletes = (array)$this->getProjectSetting('autocomplete', $project_id);
+			$streetNumbers = (array)$this->getProjectSetting('street-number', $project_id);
+			$streets = (array)$this->getProjectSetting('street', $project_id);
+			$cities = (array)$this->getProjectSetting('city', $project_id);
+			$counties = (array)$this->getProjectSetting('county', $project_id);
+			$states = (array)$this->getProjectSetting('state', $project_id);
+			$zips = (array)$this->getProjectSetting('zip', $project_id);
+			$countries = (array)$this->getProjectSetting('country', $project_id);
+			$latitudes = (array)$this->getProjectSetting('latitude', $project_id);
+			$longitudes = (array)$this->getProjectSetting('longitude', $project_id);
 
 			$latlngFields = array_filter(array_merge($latitudes, $longitudes));
 			$recordData = [];
