@@ -319,7 +319,7 @@ class AddressExternalModule extends \ExternalModules\AbstractExternalModule
                     }
 
                     try {
-                        let url = "https://maps.googleapis.com/maps/api/geocode/json?latlng="+event.latLng.lat()+","+event.latLng.lng()+"&key=AIzaSyDBjk9eQKKFWa2CLSMQuPlYdDkXIn_e2fA";
+                        let url = "https://maps.googleapis.com/maps/api/geocode/json?latlng="+event.latLng.lat()+","+event.latLng.lng()+"&key=<?=$key;?>";
                         const response = await fetch(url);
                         const data = await response.json();
 
